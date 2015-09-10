@@ -21,4 +21,4 @@
 
 
 To do
-- ensure step 5 parses only the necessary data  
+- ensure all regexs give matches - incl mfipartner and activity type
